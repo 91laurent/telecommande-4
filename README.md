@@ -10,6 +10,12 @@ Pour Windows 64 bits. En français.
 
 **[Télécharger la dernière version](../../releases/latest)**
 
+
+
+https://github.com/user-attachments/assets/ae81289e-226a-4bf1-8151-45d69f5595f7
+
+
+
 *Les quatre images montrent l'interface avec des raccourcis d'exemple, inventés. Faites dans un navigateur, ce ne sont pas des captures de l'application en marche. Les cercles roses, leurs numéros, les traits qui les relient et les marges noires de chaque côté sont ajoutés ; l'heure (09:41) est la même partout. Sous chaque image, la légende numérotée a les numéros des cercles.*
 
 ## En images
