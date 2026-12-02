@@ -1,6 +1,6 @@
 > **Note: Télécommande 4 is in French only** (both the app and its installer).
 
-# Télécommande 4 :fr:
+# Télécommande 4 <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1eb-1f1f7.png" alt="drapeau français" width="32" height="32">
 
 Vos applications, adresses, scripts et commandes, à portée d'un clic. Un menu s'ouvre aussi au clavier, là où se trouve la souris (Alt + T proposé d'abord, à activer dans les Paramètres ; la combinaison se choisit).
 
@@ -22,7 +22,7 @@ https://github.com/user-attachments/assets/ae81289e-226a-4bf1-8151-45d69f5595f7
 
 ### Écran principal
 
-![L'écran principal de la Télécommande 4, avec quatre zones numérotées](apercu.png)
+<img src="apercu.png" alt="L'écran principal de la Télécommande 4, avec quatre zones numérotées" width="560">
 
 **Légende**
 
@@ -37,7 +37,7 @@ https://github.com/user-attachments/assets/ae81289e-226a-4bf1-8151-45d69f5595f7
 
 ### Un groupe
 
-![Un groupe ouvert : les zones 1 à 4 de l'écran principal, le bouton du groupe, « Tout lancer » et les autres boutons de la page du groupe](apercu-groupe.png)
+<img src="apercu-groupe.png" alt="Un groupe ouvert : les zones 1 à 4 de l'écran principal, le bouton du groupe, « Tout lancer » et les autres boutons de la page du groupe" width="560">
 
 **Légende**
 
@@ -62,7 +62,7 @@ https://github.com/user-attachments/assets/ae81289e-226a-4bf1-8151-45d69f5595f7
 
 ### Ajouter un raccourci
 
-![La fenêtre « Nouveau raccourci » : 1 la zone où glisser un fichier, 2 le choix du type, 3 « Parcourir »](apercu-ajout.png)
+<img src="apercu-ajout.png" alt="La fenêtre « Nouveau raccourci » : 1 la zone où glisser un fichier, 2 le choix du type, 3 « Parcourir »" width="560">
 
 **Légende**
 
@@ -76,7 +76,7 @@ https://github.com/user-attachments/assets/ae81289e-226a-4bf1-8151-45d69f5595f7
 
 La fenêtre est allongée sur cette image pour montrer toute la page ; dans la vraie fenêtre, on la fait défiler.
 
-![La page des Paramètres, avec sept zones numérotées](apercu-parametres.png)
+<img src="apercu-parametres.png" alt="La page des Paramètres, avec sept zones numérotées" width="560">
 
 **Légende**
 
